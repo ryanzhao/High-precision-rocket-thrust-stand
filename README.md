@@ -3,8 +3,8 @@ Hardware:
 Connect the HX711 Module:
 VCC: Connect to Arduino 5V.
 GND: Connect to Arduino GND.
-DT (Data): Connect to Arduino digital pin 2.
-SCK (Clock): Connect to Arduino digital pin 3.
+DT (Data): Connect to Arduino digital pin 4.
+SCK (Clock): Connect to Arduino digital pin 5.
 Load Cell (Weighing Sensor):
 Connect the load cell to the HX711 module's E+, E-, A+, A- pins according to the sensor documentation.
 Software:
@@ -19,7 +19,7 @@ Step 2: Calibrate the HX711
 First, you’ll need to run a calibration program to determine the calibration factor for your specific load cell. This will ensure that the readings from the sensor are accurate in terms of real-world units (e.g., grams or kilograms).
 Calibration Steps:
 Upload this calibration code to your Arduino.
-Open the Serial Monitor in Arduino IDE (set the baud rate to 9600).
+Open the Serial Monitor in Arduino IDE (set the baud rate to 57600).
 The program will prompt you to place a known weight (e.g., 500 grams) on the load cell.
 Once placed, input the known weight (in grams) into the serial monitor and press Enter.
 The program will calculate and print the calibration factor.
